@@ -1,5 +1,5 @@
 public class Ave extends Animal{
-    int cantidadPlumas;
+    private int cantidadPlumas;
     public Ave (String nombre, String ruido, int plumas){
     super(nombre, ruido);
     this.cantidadPlumas = plumas;
