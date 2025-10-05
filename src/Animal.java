@@ -1,6 +1,6 @@
 public class Animal {
-    String nombreCientifico;
-    String ruidoAnimal;
+    protected String nombreCientifico;
+    protected String ruidoAnimal;
     public Animal (){
     }
     public Animal (String nombreCientifico,String ruido){
